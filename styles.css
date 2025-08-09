@@ -12,6 +12,14 @@ p {
   font-weight: bold;
 }
 
+.colorized {
+  color:chocolate;
+}
+
+.underlined {
+  text-decoration: underline;
+}
+
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
